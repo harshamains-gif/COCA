@@ -1,0 +1,53 @@
+================================================================================
+COCA HEART SEGMENTATION - MODEL EVALUATION
+================================================================================
+Checkpoint: /mnt/c/Users/Kartheek Budime/OneDrive/Desktop/COCA_model/best_model.pth
+Split: test
+Device: cuda
+
+Discovered 49 paired scan/mask files
+[TEST] Loaded 8 paired scan/mask volumes
+  Example volume shape: (67, 151, 151)
+  Patch size: (64, 128, 128)
+  Augmentation: False
+Loaded model from epoch 91 (val Dice: 0.9565861225128174)
+Parameters: 1,422,433
+
+Evaluating 8 volumes...
+Patch size: (64, 128, 128), Stride: (32, 64, 64)
+
+  [1/8] scan_0018_Pro_Gated_Calcium_Score_(CS)_3.0_Qr36_2_BestDiast_70_%.npy
+    Shape: (67, 151, 151)
+    Dice: 0.9577 | HD95: nanmm | Prec: 0.9598 | Recall: 0.9556 | Time: 1.0s
+  [2/8] scan_0049_Pro_Gated_Calcium_Score_(CS)_3.0_Qr36_2_BestDiast_70_%.npy
+    Shape: (54, 155, 155)
+    Dice: 0.9612 | HD95: nanmm | Prec: 0.9733 | Recall: 0.9495 | Time: 0.2s
+  [3/8] scan_0020_Pro_Gated_CS_3.0_Qr36_2_BestDiast_70_%.npy
+    Shape: (59, 129, 129)
+    Dice: 0.9567 | HD95: nanmm | Prec: 0.9672 | Recall: 0.9464 | Time: 0.2s
+  [4/8] scan_0007_Pro_Gated_CS_3.0_I30f_3_70%.npy
+    Shape: (68, 149, 149)
+    Dice: 0.9482 | HD95: nanmm | Prec: 0.9447 | Recall: 0.9518 | Time: 0.4s
+  [5/8] scan_0043_Pro_Gated_Calcium_Score_(CS)_3.0_Qr36_2_BestDiast_71_%.npy
+    Shape: (65, 139, 139)
+    Dice: 0.9361 | HD95: nanmm | Prec: 0.9166 | Recall: 0.9566 | Time: 0.4s
+  [6/8] scan_0014_Pro_Gated_CS_3.0_I30f_3_70%.npy
+    Shape: (55, 131, 131)
+    Dice: 0.9470 | HD95: nanmm | Prec: 0.9420 | Recall: 0.9521 | Time: 0.2s
+  [7/8] scan_0028_Pro_Gated_Calcium_Score_(CS)_3.0_Qr36_2_BestDiast_71_%.npy
+    Shape: (50, 113, 113)
+    Dice: 0.9512 | HD95: nanmm | Prec: 0.9501 | Recall: 0.9524 | Time: 0.0s
+  [8/8] scan_0038_Pro_Gated_Calcium_Score_(CS)_3.0_Qr36_2_BestDiast_72_%.npy
+    Shape: (58, 144, 144)
+    Dice: 0.9318 | HD95: nanmm | Prec: 0.9173 | Recall: 0.9468 | Time: 0.2s
+
+================================================================================
+EVALUATION SUMMARY
+================================================================================
+Samples evaluated: 8
+Mean Dice:         0.9488 ± 0.0097
+Median Dice:       0.9497
+Range:             [0.9318, 0.9612]
+Mean Precision:    0.9464
+Mean Recall:       0.9514
+Avg Inference:     0.33s per volume
